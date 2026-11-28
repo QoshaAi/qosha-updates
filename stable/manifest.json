@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-11-28T19:49:19+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.53.1/qosha-layer.zip",
+     "sha256": "eb46d45d03c079336f9e2919078c63c4e5b1daed867c677433aefb0c2816844a",
+     "size": 28502089
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha's side panel in your own Chrome: the Qosha icon opens Home's side chat next to the page you're on.",
+   "rings": [
+    "ren-mac"
+   ],
+   "version": "1.20.53.1"
+  },
+  {
    "created": "2026-11-28T18:57:34+00:00",
    "files": [
     {
@@ -97,27 +114,10 @@
     "test-pc"
    ],
    "version": "1.20.50.5"
-  },
-  {
-   "created": "2026-11-27T23:27:13+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.50.4/qosha-layer.zip",
-     "sha256": "7936540e5e591701cbfad0184e2abf6f9463b8a483a3c81a1906dd47d83351a2",
-     "size": 26044652
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Test version for your Mac: Qosha accepts its Chrome Web Store copy; a calmer top row in the side chat; Google permission sealed to this computer.",
-   "rings": [
-    "ren-mac"
-   ],
-   "version": "1.20.50.4"
   }
  ],
  "schema": 1,
- "updated": "2026-11-28T18:57:34+00:00",
+ "updated": "2026-11-28T19:49:19+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
