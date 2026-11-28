@@ -19,7 +19,8 @@
    "min_engine": "0.23.2",
    "notes": "Setting up Qosha in your own Chrome is ready for the Chrome Web Store, and the AI accounts button now shows only on Home and Chat.",
    "rings": [
-    "ren-mac"
+    "ren-mac",
+    "test-pc"
    ],
    "version": "1.20.52.2"
   },
@@ -113,7 +114,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-11-28T18:09:20+00:00",
+ "updated": "2026-11-28T18:16:43+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
