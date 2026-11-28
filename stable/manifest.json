@@ -7,6 +7,26 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-11-28T18:57:34+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.53/qosha-layer.zip",
+     "sha256": "c8fe95a6102d78f83d448460263796ed4cdeff54634c343adc770262ff3ad85e",
+     "size": 26052739
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Setting up Qosha in your own Chrome is ready for the Chrome Web Store, and the AI accounts button now shows only on Home and Chat.",
+   "rings": [
+    "ren-mac",
+    "test-pc",
+    "renato",
+    "everyone"
+   ],
+   "version": "1.20.53"
+  },
+  {
    "created": "2026-11-28T18:09:20+00:00",
    "files": [
     {
@@ -94,27 +114,10 @@
     "ren-mac"
    ],
    "version": "1.20.50.4"
-  },
-  {
-   "created": "2026-11-27T21:35:25+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.50.3/qosha-layer.zip",
-     "sha256": "4df9cd569624b39d58735eb83d5757f44748cc54cc90b540900965c15f57eb0a",
-     "size": 26038262
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Test version for your Mac: every approval is answered only in Qosha's own locked window; each Chrome setup button asks there once.",
-   "rings": [
-    "ren-mac"
-   ],
-   "version": "1.20.50.3"
   }
  ],
  "schema": 1,
- "updated": "2026-11-28T18:16:43+00:00",
+ "updated": "2026-11-28T18:57:34+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
