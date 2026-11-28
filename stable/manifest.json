@@ -37,7 +37,8 @@
    "notes": "Approval cards read more plainly: no internal labels in their titles, and a card that points to a newer one says so.",
    "rings": [
     "test-pc",
-    "renato"
+    "renato",
+    "everyone"
    ],
    "version": "1.20.54"
   },
@@ -118,7 +119,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-11-28T22:29:26+00:00",
+ "updated": "2026-11-28T22:29:41+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
