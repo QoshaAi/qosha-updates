@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-11-28T18:09:20+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.52.2/qosha-layer.zip",
+     "sha256": "8a3f25ad5a0863db5f11525ff2b0913b162bd86e7aa3f57a186bc99fd0caf521",
+     "size": 26052741
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Setting up Qosha in your own Chrome is ready for the Chrome Web Store, and the AI accounts button now shows only on Home and Chat.",
+   "rings": [
+    "ren-mac"
+   ],
+   "version": "1.20.52.2"
+  },
+  {
    "created": "2026-11-28T05:59:29+00:00",
    "files": [
     {
@@ -93,28 +110,10 @@
     "ren-mac"
    ],
    "version": "1.20.50.3"
-  },
-  {
-   "created": "2026-11-27T20:25:15+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.50.2/qosha-layer.zip",
-     "sha256": "45815a90cc1935101f5be222ce0c1123eb5d787b4b1fc066c1dc1d3205adbbd9",
-     "size": 26034873
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Test version: Gemini is offered as main assistant from the first start after an update; Google sign-ins renew safely without switching accounts.",
-   "rings": [
-    "ren-mac",
-    "test-pc"
-   ],
-   "version": "1.20.50.2"
   }
  ],
  "schema": 1,
- "updated": "2026-11-28T14:57:59+00:00",
+ "updated": "2026-11-28T18:09:20+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
