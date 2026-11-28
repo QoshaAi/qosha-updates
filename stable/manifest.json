@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-11-28T21:18:25+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.54/qosha-layer.zip",
+     "sha256": "aac55702e77ae56082c2c778505df196dda6d1eb8b49e92e45047ffc6b04253e",
+     "size": 26055601
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Approval cards read more plainly: no internal labels in their titles, and a card that points to a newer one says so.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.54"
+  },
+  {
    "created": "2026-11-28T19:49:19+00:00",
    "files": [
     {
@@ -97,27 +114,10 @@
     "ren-mac"
    ],
    "version": "1.20.51"
-  },
-  {
-   "created": "2026-11-27T23:45:56+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.50.5/qosha-layer.zip",
-     "sha256": "ec08994a20f3d658e2f97888365414db894cf2a58c0b22d95cf87a20b9ca4711",
-     "size": 26044655
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Test version for the test PC: Qosha accepts its Chrome Web Store copy; a calmer top row in the side chat; Google permission sealed to this computer.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.50.5"
   }
  ],
  "schema": 1,
- "updated": "2026-11-28T19:49:19+00:00",
+ "updated": "2026-11-28T21:18:25+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
