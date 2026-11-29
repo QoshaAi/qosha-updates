@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-11-29T18:07:42+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.55.3/qosha-layer.zip",
+     "sha256": "91c679d25a0294ce672e37aea72b8258b3a5494d0f20a20a49a48d6ec561dcf0",
+     "size": 28520763
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Chrome's side panel now reads the page you're on and answers from it, with no extra tab; panel chats are in your history. Filling in forms comes next update.",
+   "rings": [
+    "ren-mac"
+   ],
+   "version": "1.20.55.3"
+  },
+  {
    "created": "2026-11-29T04:41:00+00:00",
    "files": [
     {
@@ -94,30 +111,10 @@
     "ren-mac"
    ],
    "version": "1.20.53.1"
-  },
-  {
-   "created": "2026-11-28T18:57:34+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.53/qosha-layer.zip",
-     "sha256": "c8fe95a6102d78f83d448460263796ed4cdeff54634c343adc770262ff3ad85e",
-     "size": 26052739
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Setting up Qosha in your own Chrome is ready for the Chrome Web Store, and the AI accounts button now shows only on Home and Chat.",
-   "rings": [
-    "ren-mac",
-    "test-pc",
-    "renato",
-    "everyone"
-   ],
-   "version": "1.20.53"
   }
  ],
  "schema": 1,
- "updated": "2026-11-29T04:48:40+00:00",
+ "updated": "2026-11-29T18:07:42+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
