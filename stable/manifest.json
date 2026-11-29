@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-11-29T21:25:52+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.55.4/qosha-layer.zip",
+     "sha256": "0ad8a9ab03652a5d33b15f9d4c2feb12ea8ec28386839a88b7c271a208de2686",
+     "size": 28521536
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Chrome's side panel now says plainly when its chat isn't ready yet. Same panel as before: it reads the page you're on.",
+   "rings": [
+    "ren-mac"
+   ],
+   "version": "1.20.55.4"
+  },
+  {
    "created": "2026-11-29T18:07:42+00:00",
    "files": [
     {
@@ -94,27 +111,10 @@
     "everyone"
    ],
    "version": "1.20.54"
-  },
-  {
-   "created": "2026-11-28T19:49:19+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.53.1/qosha-layer.zip",
-     "sha256": "eb46d45d03c079336f9e2919078c63c4e5b1daed867c677433aefb0c2816844a",
-     "size": 28502089
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha's side panel in your own Chrome: the Qosha icon opens Home's side chat next to the page you're on.",
-   "rings": [
-    "ren-mac"
-   ],
-   "version": "1.20.53.1"
   }
  ],
  "schema": 1,
- "updated": "2026-11-29T18:07:42+00:00",
+ "updated": "2026-11-29T21:25:52+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
