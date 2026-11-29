@@ -37,7 +37,8 @@
    "notes": "The chat box waits until Qosha is ready, so a message is never left behind while it starts. WhatsApp reads only the exact chat you chose.",
    "rings": [
     "test-pc",
-    "renato"
+    "renato",
+    "everyone"
    ],
    "version": "1.20.55"
   },
@@ -116,7 +117,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-11-29T04:46:07+00:00",
+ "updated": "2026-11-29T04:48:40+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
