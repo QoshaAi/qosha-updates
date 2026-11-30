@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-11-30T03:54:02+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.56.2/qosha-layer.zip",
+     "sha256": "78b2583028e3a11d855c4e76a0208457c1e1c3109f5e7f634a0d13988c76541e",
+     "size": 28524189
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha on your Macs now accepts the new Chrome Web Store copy of Qosha's side panel (1.1.2), with the model picker.",
+   "rings": [
+    "ren-mac"
+   ],
+   "version": "1.20.56.2"
+  },
+  {
    "created": "2026-11-30T02:14:27+00:00",
    "files": [
     {
@@ -90,29 +107,10 @@
     "ren-mac"
    ],
    "version": "1.20.55.1"
-  },
-  {
-   "created": "2026-11-29T03:45:48+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.55/qosha-layer.zip",
-     "sha256": "8e3d0d71f78396e3f22ddcc5315903bb6eedeb2c1c26d02f98855b4ffba28c3d",
-     "size": 26056440
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "The chat box waits until Qosha is ready, so a message is never left behind while it starts. WhatsApp reads only the exact chat you chose.",
-   "rings": [
-    "test-pc",
-    "renato",
-    "everyone"
-   ],
-   "version": "1.20.55"
   }
  ],
  "schema": 1,
- "updated": "2026-11-30T02:14:27+00:00",
+ "updated": "2026-11-30T03:54:02+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
