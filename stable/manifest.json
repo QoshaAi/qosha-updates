@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-04T23:21:25+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.57.2/qosha-layer.zip",
+     "sha256": "36966f13076646c25acb9ce2f2481a58eab92db6a692389d370205f9df6d5cf2",
+     "size": 28525832
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha is more careful when it types on websites for you: it won't type into password, security-code or hidden fields, and never types a card number.",
+   "rings": [
+    "ren-mac"
+   ],
+   "version": "1.20.57.2"
+  },
+  {
    "created": "2026-11-30T03:57:41+00:00",
    "files": [
     {
@@ -92,27 +109,10 @@
     "ren-mac"
    ],
    "version": "1.20.55.4"
-  },
-  {
-   "created": "2026-11-29T18:07:42+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.55.3/qosha-layer.zip",
-     "sha256": "91c679d25a0294ce672e37aea72b8258b3a5494d0f20a20a49a48d6ec561dcf0",
-     "size": 28520763
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Chrome's side panel now reads the page you're on and answers from it, with no extra tab; panel chats are in your history. Filling in forms comes next update.",
-   "rings": [
-    "ren-mac"
-   ],
-   "version": "1.20.55.3"
   }
  ],
  "schema": 1,
- "updated": "2026-11-30T09:03:58+00:00",
+ "updated": "2026-12-04T23:21:25+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
