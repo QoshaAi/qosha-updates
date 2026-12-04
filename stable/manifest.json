@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-04T23:22:48+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.57.3/qosha-layer.zip",
+     "sha256": "ee625b1ad3fc3e5e9d39040e7b5e73abef34ce81cc45f15172867c89d4db6a3a",
+     "size": 26061165
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha is more careful when it types on websites for you: it won't type into password, security-code or hidden fields, and never types a card number.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.57.3"
+  },
+  {
    "created": "2026-12-04T23:21:25+00:00",
    "files": [
     {
@@ -92,27 +109,10 @@
     "test-pc"
    ],
    "version": "1.20.56"
-  },
-  {
-   "created": "2026-11-29T21:25:52+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.55.4/qosha-layer.zip",
-     "sha256": "0ad8a9ab03652a5d33b15f9d4c2feb12ea8ec28386839a88b7c271a208de2686",
-     "size": 28521536
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Chrome's side panel now says plainly when its chat isn't ready yet. Same panel as before: it reads the page you're on.",
-   "rings": [
-    "ren-mac"
-   ],
-   "version": "1.20.55.4"
   }
  ],
  "schema": 1,
- "updated": "2026-12-04T23:21:25+00:00",
+ "updated": "2026-12-04T23:22:48+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
