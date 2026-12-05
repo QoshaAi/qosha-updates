@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-05T21:36:52+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.62/qosha-layer.zip",
+     "sha256": "1fbb9caf8789867c3c5504d3c2c8170021681cc49f61d83c2cbf38c4d6248cef",
+     "size": 26068976
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha asks before every delete a terminal can write, also mirrors like rsync --delete and robocopy /MIR, and files that look missing.",
+   "rings": [
+    "renato"
+   ],
+   "version": "1.20.62"
+  },
+  {
    "created": "2026-12-05T20:06:07+00:00",
    "files": [
     {
@@ -91,27 +108,10 @@
     "test-pc"
    ],
    "version": "1.20.60.90"
-  },
-  {
-   "created": "2026-12-05T07:29:48+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.60.2/qosha-layer.zip",
-     "sha256": "e12ce8074dcdf6acb2d7ed9bef63b9798976bfdb3f206e2fefa2476a6774fc07",
-     "size": 26067088
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Test build: after you press Update now on Windows, Qosha's window comes back in front.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.60.2"
   }
  ],
  "schema": 1,
- "updated": "2026-12-05T20:06:07+00:00",
+ "updated": "2026-12-05T21:36:52+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
