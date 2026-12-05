@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-05T04:58:55+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.59.1/qosha-layer.zip",
+     "sha256": "092f076739490b76df5f0e4576812c21e6cf7edc4a9ee442778ce9d95a602177",
+     "size": 28529620
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha now always asks before a command deletes, sends or uploads something, whichever AI you use.",
+   "rings": [
+    "ren-mac"
+   ],
+   "version": "1.20.59.1"
+  },
+  {
    "created": "2026-12-05T04:58:02+00:00",
    "files": [
     {
@@ -94,29 +111,10 @@
     "ren-mac"
    ],
    "version": "1.20.57.2"
-  },
-  {
-   "created": "2026-11-30T03:57:41+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.57/qosha-layer.zip",
-     "sha256": "8a8d2c0ff276ce41fbd63ec8c1567b95eea61d87d24801851b2a6372854c4096",
-     "size": 26059370
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha now works with the new Chrome Web Store copy of Qosha's add-on (1.1.2), so you can add Qosha to Chrome from the store.",
-   "rings": [
-    "test-pc",
-    "renato",
-    "everyone"
-   ],
-   "version": "1.20.57"
   }
  ],
  "schema": 1,
- "updated": "2026-12-05T04:58:02+00:00",
+ "updated": "2026-12-05T04:58:55+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
