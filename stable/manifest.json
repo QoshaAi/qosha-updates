@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-05T07:13:59+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.60.1/qosha-layer.zip",
+     "sha256": "01f118d2fec1afaf0f462e1391a90d4f40a9fb21b1e3f1ddd51d8bb335c51aeb",
+     "size": 28529910
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha now always asks before a command deletes, sends or uploads something, whichever AI you use. On Windows, no black box shows while Qosha updates.",
+   "rings": [
+    "ren-mac"
+   ],
+   "version": "1.20.60.1"
+  },
+  {
    "created": "2026-12-05T06:56:52+00:00",
    "files": [
     {
@@ -94,27 +111,10 @@
     "renato"
    ],
    "version": "1.20.58"
-  },
-  {
-   "created": "2026-12-05T00:22:01+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.57.4/qosha-layer.zip",
-     "sha256": "e7930bbe468c88776a1f00123e697c32bc2e6dae831a902c222f4cdbbeee8e9d",
-     "size": 26063080
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha's window now comes back by itself after an update on Windows, and no black box shows while it updates. Qosha is also more careful when it types on websites for you.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.57.4"
   }
  ],
  "schema": 1,
- "updated": "2026-12-05T06:56:52+00:00",
+ "updated": "2026-12-05T07:13:59+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
