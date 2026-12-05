@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-05T04:58:02+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.59/qosha-layer.zip",
+     "sha256": "f6fcf29d44527437d456033d8708c3b1818e0e84ec9693eedf79a52a0aa6d9de",
+     "size": 26064679
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha now always asks before a command deletes, sends or uploads something, whichever AI you use. On Windows, its window comes back after an update with no black box.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.59"
+  },
+  {
    "created": "2026-12-05T00:36:10+00:00",
    "files": [
     {
@@ -96,27 +113,10 @@
     "everyone"
    ],
    "version": "1.20.57"
-  },
-  {
-   "created": "2026-11-30T03:54:02+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.56.2/qosha-layer.zip",
-     "sha256": "78b2583028e3a11d855c4e76a0208457c1e1c3109f5e7f634a0d13988c76541e",
-     "size": 28524189
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha on your Macs now accepts the new Chrome Web Store copy of Qosha's side panel (1.1.2), with the model picker.",
-   "rings": [
-    "ren-mac"
-   ],
-   "version": "1.20.56.2"
   }
  ],
  "schema": 1,
- "updated": "2026-12-05T02:41:47+00:00",
+ "updated": "2026-12-05T04:58:02+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
