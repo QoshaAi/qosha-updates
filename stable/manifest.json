@@ -36,7 +36,8 @@
    "min_engine": "0.23.2",
    "notes": "After an update you started, Qosha no longer pulls its window over the app you are using; its taskbar button flashes until you open it.",
    "rings": [
-    "renato"
+    "renato",
+    "everyone"
    ],
    "version": "1.20.63"
   },
@@ -111,7 +112,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-05T22:52:04+00:00",
+ "updated": "2026-12-05T22:52:35+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
