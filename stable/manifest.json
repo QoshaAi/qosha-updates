@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-05T00:36:10+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.58/qosha-layer.zip",
+     "sha256": "dc22a62ba1d57eabf4c1caba71acfafe6279177b0bedb5e20975fe54491f9aaf",
+     "size": 26063355
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha's window now comes back by itself after an update on Windows, and no black box shows while it updates. Qosha is also more careful when it types on websites for you.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.58"
+  },
+  {
    "created": "2026-12-05T00:22:01+00:00",
    "files": [
     {
@@ -92,27 +109,10 @@
     "ren-mac"
    ],
    "version": "1.20.56.2"
-  },
-  {
-   "created": "2026-11-30T02:14:27+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.56.1/qosha-layer.zip",
-     "sha256": "f51c8b3a317fd0c2bbd5226199cc7d32c00295bfc4f37ca7e36d97ea39f2937e",
-     "size": 28523585
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "The side chat now has the full model picker (assistant, model, effort), and Always allow is the highlighted choice on cards.",
-   "rings": [
-    "ren-mac"
-   ],
-   "version": "1.20.56.1"
   }
  ],
  "schema": 1,
- "updated": "2026-12-05T00:22:01+00:00",
+ "updated": "2026-12-05T00:36:10+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
