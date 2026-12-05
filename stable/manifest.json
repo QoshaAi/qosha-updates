@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-05T00:22:01+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.57.4/qosha-layer.zip",
+     "sha256": "e7930bbe468c88776a1f00123e697c32bc2e6dae831a902c222f4cdbbeee8e9d",
+     "size": 26063080
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha's window now comes back by itself after an update on Windows, and no black box shows while it updates. Qosha is also more careful when it types on websites for you.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.57.4"
+  },
+  {
    "created": "2026-12-04T23:22:48+00:00",
    "files": [
     {
@@ -92,27 +109,10 @@
     "ren-mac"
    ],
    "version": "1.20.56.1"
-  },
-  {
-   "created": "2026-11-29T23:48:24+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.56/qosha-layer.zip",
-     "sha256": "006c1bf73b708ce388d9dac15ee075eeb50e4e7db1bd972a074da31371359e90",
-     "size": 26058667
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha now works with Qosha's new Chrome Web Store add-on, so you can add Qosha to Chrome from the store.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.56"
   }
  ],
  "schema": 1,
- "updated": "2026-12-04T23:22:48+00:00",
+ "updated": "2026-12-05T00:22:01+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
