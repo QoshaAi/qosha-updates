@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-05T22:18:09+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.62.2/qosha-layer.zip",
+     "sha256": "f39e3011e5226b1a59cedcbdb1fb6fa2fe81b23c3540013b82a330d2eaea3399",
+     "size": 26069026
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "After an update you started, Qosha no longer pulls its window over the app you are using; its taskbar button flashes instead.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.62.2"
+  },
+  {
    "created": "2026-12-05T21:37:44+00:00",
    "files": [
     {
@@ -92,27 +109,10 @@
     "everyone"
    ],
    "version": "1.20.61"
-  },
-  {
-   "created": "2026-12-05T15:48:55+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.60.92/qosha-layer.zip",
-     "sha256": "cb06a0da14c1e570744ab9c645f4bda7db976139efe93c0b554e60527f2d0e98",
-     "size": 26068377
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Test build for the test PC only, deliberately broken 1.20.60.90 replaced: this one is 1.20.60.2 plus the fix that makes Qosha ask before every delete a Windows terminal can write.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.60.92"
   }
  ],
  "schema": 1,
- "updated": "2026-12-05T21:38:24+00:00",
+ "updated": "2026-12-05T22:18:09+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
