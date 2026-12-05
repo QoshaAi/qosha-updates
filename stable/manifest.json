@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-05T22:52:04+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.63.1/qosha-layer.zip",
+     "sha256": "e6cff49dcf9672ba215839dba25944b1d9dff6b321a370d985ceb4158b0f3aa6",
+     "size": 28531850
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Same Qosha as your last update; this keeps your Mac on the version with the Chrome side panel.",
+   "rings": [
+    "ren-mac"
+   ],
+   "version": "1.20.63.1"
+  },
+  {
    "created": "2026-12-05T22:51:19+00:00",
    "files": [
     {
@@ -91,27 +108,10 @@
     "test-pc"
    ],
    "version": "1.20.61.2"
-  },
-  {
-   "created": "2026-12-05T20:01:19+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.61.1/qosha-layer.zip",
-     "sha256": "2b5551620e6f90df8ae32cbfa4d9aa7df141edc4c78202ec4202c19bfd86a650",
-     "size": 28531673
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha asks before every delete a terminal can write (also mirrors like rsync --delete and robocopy /MIR, and files that look missing).",
-   "rings": [
-    "ren-mac"
-   ],
-   "version": "1.20.61.1"
   }
  ],
  "schema": 1,
- "updated": "2026-12-05T22:51:19+00:00",
+ "updated": "2026-12-05T22:52:04+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
