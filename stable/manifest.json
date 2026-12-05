@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-05T22:51:19+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.63/qosha-layer.zip",
+     "sha256": "2ce79dc635fa7e3f2ddb06bee1bff460d557243ad514892f7a6fed349b3749a5",
+     "size": 26069029
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "After an update you started, Qosha no longer pulls its window over the app you are using; its taskbar button flashes until you open it.",
+   "rings": [
+    "renato"
+   ],
+   "version": "1.20.63"
+  },
+  {
    "created": "2026-12-05T22:18:09+00:00",
    "files": [
     {
@@ -91,28 +108,10 @@
     "ren-mac"
    ],
    "version": "1.20.61.1"
-  },
-  {
-   "created": "2026-12-05T19:59:54+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.61/qosha-layer.zip",
-     "sha256": "e1aa8028fe81b1c7c4372cc53a3574e3345d977fab32e52d3f571341ee410902",
-     "size": 26068734
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha now always asks before a command deletes a file on Windows, however the path is written.",
-   "rings": [
-    "renato",
-    "everyone"
-   ],
-   "version": "1.20.61"
   }
  ],
  "schema": 1,
- "updated": "2026-12-05T22:18:09+00:00",
+ "updated": "2026-12-05T22:51:19+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
