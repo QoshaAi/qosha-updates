@@ -36,7 +36,8 @@
    "min_engine": "0.23.2",
    "notes": "Qosha asks before every delete a terminal can write, also mirrors like rsync --delete and robocopy /MIR, and files that look missing.",
    "rings": [
-    "renato"
+    "renato",
+    "everyone"
    ],
    "version": "1.20.62"
   },
@@ -111,7 +112,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-05T21:37:44+00:00",
+ "updated": "2026-12-05T21:38:24+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
