@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-05T21:37:44+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.62.1/qosha-layer.zip",
+     "sha256": "806415bb25599ef9aae4e41594cb3397780aebd0e38126eeab9920bb713b09ed",
+     "size": 28531844
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha asks before every delete a terminal can write (also mirrors like rsync --delete and robocopy /MIR, and files that look missing).",
+   "rings": [
+    "ren-mac"
+   ],
+   "version": "1.20.62.1"
+  },
+  {
    "created": "2026-12-05T21:36:52+00:00",
    "files": [
     {
@@ -91,27 +108,10 @@
     "test-pc"
    ],
    "version": "1.20.60.92"
-  },
-  {
-   "created": "2026-12-05T15:42:40+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.60.90/qosha-layer.zip",
-     "sha256": "a423c22279af30433aca1597fd1c0fdabe015aafe940f0d85480340a14d462c6",
-     "size": 26067268
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Test build for the test PC only, deliberately broken: the window does not come back after an update and a console opens. Used to prove the update check catches it; replaced by 1.20.60.92.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.60.90"
   }
  ],
  "schema": 1,
- "updated": "2026-12-05T21:36:52+00:00",
+ "updated": "2026-12-05T21:37:44+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
