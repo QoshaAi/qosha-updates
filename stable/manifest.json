@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-05T15:42:40+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.60.90/qosha-layer.zip",
+     "sha256": "a423c22279af30433aca1597fd1c0fdabe015aafe940f0d85480340a14d462c6",
+     "size": 26067268
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Test build for the test PC only, deliberately broken: the window does not come back after an update and a console opens. Used to prove the update check catches it; replaced by 1.20.60.92.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.60.90"
+  },
+  {
    "created": "2026-12-05T07:29:48+00:00",
    "files": [
     {
@@ -91,27 +108,10 @@
     "ren-mac"
    ],
    "version": "1.20.59.1"
-  },
-  {
-   "created": "2026-12-05T04:58:02+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.59/qosha-layer.zip",
-     "sha256": "f6fcf29d44527437d456033d8708c3b1818e0e84ec9693eedf79a52a0aa6d9de",
-     "size": 26064679
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha now always asks before a command deletes, sends or uploads something, whichever AI you use. On Windows, its window comes back after an update with no black box.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.59"
   }
  ],
  "schema": 1,
- "updated": "2026-12-05T07:29:48+00:00",
+ "updated": "2026-12-05T15:42:40+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
