@@ -36,7 +36,8 @@
    "min_engine": "0.23.2",
    "notes": "Qosha now always asks before a command deletes a file on Windows, however the path is written.",
    "rings": [
-    "renato"
+    "renato",
+    "everyone"
    ],
    "version": "1.20.61"
   },
@@ -110,7 +111,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-05T20:01:19+00:00",
+ "updated": "2026-12-05T20:03:10+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
