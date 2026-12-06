@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-06T23:50:38+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67/qosha-layer.zip",
+     "sha256": "9472a5fc1f82b5f4fbc39232beebc3b002ec8e7e0e35d27e3ca82ea923a34838",
+     "size": 26136733
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha can replace text in your own Google Docs, after a card that shows each change. Always allow now works for it.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67"
+  },
+  {
    "created": "2026-12-06T22:59:48+00:00",
    "files": [
     {
@@ -91,27 +108,10 @@
     "test-pc"
    ],
    "version": "1.20.65.5"
-  },
-  {
-   "created": "2026-12-06T17:04:59+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.65.4/qosha-layer.zip",
-     "sha256": "874b6b3bd66079dcf8e9de53cff98c01793d31bec5646be1e2b41722cdc085b3",
-     "size": 26122150
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "On a new install, the Qosha logo in Chat and on Home now shows right away instead of a plain green or white square.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.65.4"
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T22:59:48+00:00",
+ "updated": "2026-12-06T23:50:38+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
