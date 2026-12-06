@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-06T05:08:08+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.64.2/qosha-layer.zip",
+     "sha256": "999c6eb2215a7ec4345971baf2ef0586622fb0f85462b9527e406a7b1583a980",
+     "size": 26073235
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Connecting your first AI now picks its newest model. Home and Chat no longer jump while they load, and only one setup message shows at a time.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.64.2"
+  },
+  {
    "created": "2026-12-06T01:50:42+00:00",
    "files": [
     {
@@ -92,27 +109,10 @@
     "everyone"
    ],
    "version": "1.20.63"
-  },
-  {
-   "created": "2026-12-05T22:18:09+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.62.2/qosha-layer.zip",
-     "sha256": "f39e3011e5226b1a59cedcbdb1fb6fa2fe81b23c3540013b82a330d2eaea3399",
-     "size": 26069026
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "After an update you started, Qosha no longer pulls its window over the app you are using; its taskbar button flashes instead.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.62.2"
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T01:51:14+00:00",
+ "updated": "2026-12-06T05:08:08+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
