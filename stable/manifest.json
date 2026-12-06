@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-06T21:00:43+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.66/qosha-layer.zip",
+     "sha256": "74dca65efd7cf8043b1dddfca1c1a53ef598ffc1de10ffc9292d66652e602744",
+     "size": 26123387
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "The Ask Qosha box is in place as soon as Home opens. Home and Chat show the Qosha logo right away on a new computer. Setup repeats less work.",
+   "rings": [
+    "renato"
+   ],
+   "version": "1.20.66"
+  },
+  {
    "created": "2026-12-06T17:38:04+00:00",
    "files": [
     {
@@ -90,28 +107,10 @@
     "ren-mac"
    ],
    "version": "1.20.65.1"
-  },
-  {
-   "created": "2026-12-06T14:00:34+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.65/qosha-layer.zip",
-     "sha256": "fec1afa412fa693c2b88ec57628822d1fd898f5095e271bacc7a44072bff2b4b",
-     "size": 26079590
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Connecting your AI picks its newest model. Home and Chat open at once. A click outside the Connect your AI panel closes it and never presses a button under it.",
-   "rings": [
-    "renato",
-    "everyone"
-   ],
-   "version": "1.20.65"
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T17:38:04+00:00",
+ "updated": "2026-12-06T21:00:43+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
