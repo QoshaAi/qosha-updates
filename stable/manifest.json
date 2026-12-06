@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-06T01:50:09+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.64/qosha-layer.zip",
+     "sha256": "45f5f40772f0a372ae31b2a9cc5de75c1dadee38ab932e5466b86c5f310e6819",
+     "size": 26071268
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Approval cards name the file in simple steps; a clearer loading screen; a declined step says it was not run; Home suggestions never read twice.",
+   "rings": [
+    "renato"
+   ],
+   "version": "1.20.64"
+  },
+  {
    "created": "2026-12-06T01:13:34+00:00",
    "files": [
     {
@@ -91,28 +108,10 @@
     "ren-mac"
    ],
    "version": "1.20.62.1"
-  },
-  {
-   "created": "2026-12-05T21:36:52+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.62/qosha-layer.zip",
-     "sha256": "1fbb9caf8789867c3c5504d3c2c8170021681cc49f61d83c2cbf38c4d6248cef",
-     "size": 26068976
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha asks before every delete a terminal can write, also mirrors like rsync --delete and robocopy /MIR, and files that look missing.",
-   "rings": [
-    "renato",
-    "everyone"
-   ],
-   "version": "1.20.62"
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T01:13:34+00:00",
+ "updated": "2026-12-06T01:50:09+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
