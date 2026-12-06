@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-06T17:04:59+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.65.4/qosha-layer.zip",
+     "sha256": "874b6b3bd66079dcf8e9de53cff98c01793d31bec5646be1e2b41722cdc085b3",
+     "size": 26122150
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "On a new install, the Qosha logo in Chat and on Home now shows right away instead of a plain green or white square.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.65.4"
+  },
+  {
    "created": "2026-12-06T15:40:38+00:00",
    "files": [
     {
@@ -91,27 +108,10 @@
     "test-pc"
    ],
    "version": "1.20.64.4"
-  },
-  {
-   "created": "2026-12-06T06:33:42+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.64.3/qosha-layer.zip",
-     "sha256": "40f374e3c3c22c7b895aebc09525e5ade92cdeb01ece3d05b89caac15b8a185a",
-     "size": 26078034
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha picks your AI's newest model as soon as you connect it. Home and Chat stay still while they load, and a click outside the Connect your AI panel closes it and goes where you clicked.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.64.3"
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T15:40:38+00:00",
+ "updated": "2026-12-06T17:04:59+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
