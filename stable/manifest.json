@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-06T15:40:38+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.65.3/qosha-layer.zip",
+     "sha256": "46b363ddf0eb998fed2b1d3c7c92176d99bd1e64974b846ef33ea83f68f3d373",
+     "size": 26081672
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "On a new install, the Qosha logo in the Ask Qosha box on Home now shows right away instead of a blank white square.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.65.3"
+  },
+  {
    "created": "2026-12-06T14:09:56+00:00",
    "files": [
     {
@@ -91,27 +108,10 @@
     "test-pc"
    ],
    "version": "1.20.64.3"
-  },
-  {
-   "created": "2026-12-06T05:08:08+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.64.2/qosha-layer.zip",
-     "sha256": "999c6eb2215a7ec4345971baf2ef0586622fb0f85462b9527e406a7b1583a980",
-     "size": 26073235
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Connecting your first AI now picks its newest model. Home and Chat no longer jump while they load, and only one setup message shows at a time.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.64.2"
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T14:09:56+00:00",
+ "updated": "2026-12-06T15:40:38+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
