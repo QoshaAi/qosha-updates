@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-06T23:51:16+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.1/qosha-layer.zip",
+     "sha256": "902ea5d6d5bbbddda13ece1578d9d7a1e34e3264c98adabfa5c3198bbf4eb75b",
+     "size": 28598146
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Same update for your Mac: Qosha can replace text in your own Google Docs, after a card that shows each change. Always allow now works for it.",
+   "rings": [
+    "ren-mac"
+   ],
+   "version": "1.20.67.1"
+  },
+  {
    "created": "2026-12-06T23:50:38+00:00",
    "files": [
     {
@@ -91,27 +108,10 @@
     "everyone"
    ],
    "version": "1.20.66"
-  },
-  {
-   "created": "2026-12-06T17:38:04+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.65.5/qosha-layer.zip",
-     "sha256": "830bb3df7bd8fd1121bec664d37c6e2cc6ec05fa5017ac78fb46237ed450bbd9",
-     "size": 26123383
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Setting up Qosha on a new computer does less repeated work in Qosha's own setup step.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.65.5"
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T23:50:38+00:00",
+ "updated": "2026-12-06T23:51:16+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
