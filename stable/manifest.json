@@ -36,7 +36,8 @@
    "min_engine": "0.23.2",
    "notes": "Connecting your AI picks its newest model. Home and Chat open at once. A click outside the Connect your AI panel closes it and never presses a button under it.",
    "rings": [
-    "renato"
+    "renato",
+    "everyone"
    ],
    "version": "1.20.65"
   },
@@ -110,7 +111,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T14:01:08+00:00",
+ "updated": "2026-12-06T14:01:41+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
