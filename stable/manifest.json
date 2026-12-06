@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-06T14:01:08+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.65.1/qosha-layer.zip",
+     "sha256": "32bfe94844b92d7e6830bf083a4dd057306cecb51aeb3053b4ce43679f7a4125",
+     "size": 28542441
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Same update for your Mac: connecting your AI picks its newest model, Home and Chat open at once, and a click outside the Connect your AI panel never presses a button under it.",
+   "rings": [
+    "ren-mac"
+   ],
+   "version": "1.20.65.1"
+  },
+  {
    "created": "2026-12-06T14:00:34+00:00",
    "files": [
     {
@@ -90,28 +107,10 @@
     "ren-mac"
    ],
    "version": "1.20.64.1"
-  },
-  {
-   "created": "2026-12-06T01:50:09+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.64/qosha-layer.zip",
-     "sha256": "45f5f40772f0a372ae31b2a9cc5de75c1dadee38ab932e5466b86c5f310e6819",
-     "size": 26071268
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Approval cards name the file in simple steps; a clearer loading screen; a declined step says it was not run; Home suggestions never read twice.",
-   "rings": [
-    "renato",
-    "everyone"
-   ],
-   "version": "1.20.64"
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T14:00:34+00:00",
+ "updated": "2026-12-06T14:01:08+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
