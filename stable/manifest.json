@@ -36,7 +36,8 @@
    "min_engine": "0.23.2",
    "notes": "The Ask Qosha box is in place as soon as Home opens. Home and Chat show the Qosha logo right away on a new computer. Setup repeats less work.",
    "rings": [
-    "renato"
+    "renato",
+    "everyone"
    ],
    "version": "1.20.66"
   },
@@ -110,7 +111,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T21:01:19+00:00",
+ "updated": "2026-12-06T21:01:53+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
