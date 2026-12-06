@@ -36,7 +36,8 @@
    "min_engine": "0.23.2",
    "notes": "Approval cards name the file in simple steps; a clearer loading screen; a declined step says it was not run; Home suggestions never read twice.",
    "rings": [
-    "renato"
+    "renato",
+    "everyone"
    ],
    "version": "1.20.64"
   },
@@ -111,7 +112,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T01:50:42+00:00",
+ "updated": "2026-12-06T01:51:14+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
