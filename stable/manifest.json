@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-06T14:09:56+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.65.2/qosha-layer.zip",
+     "sha256": "9ca15db61d64b8b5b965649ef0e9ba65c21c6242d86c811222b9cc569b520776",
+     "size": 26079589
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "The Ask Qosha box on Home is in place as soon as Home opens, instead of pushing the page down a moment later.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.65.2"
+  },
+  {
    "created": "2026-12-06T14:01:08+00:00",
    "files": [
     {
@@ -91,27 +108,10 @@
     "test-pc"
    ],
    "version": "1.20.64.2"
-  },
-  {
-   "created": "2026-12-06T01:50:42+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.64.1/qosha-layer.zip",
-     "sha256": "36d2b1662d0bd6d27957b7b5b7c16da8b7cc71e269730efebca05a5193dd892e",
-     "size": 28534195
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "The same update for your Mac, with the Chrome side panel's declined line saying the step was not run.",
-   "rings": [
-    "ren-mac"
-   ],
-   "version": "1.20.64.1"
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T14:01:41+00:00",
+ "updated": "2026-12-06T14:09:56+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
