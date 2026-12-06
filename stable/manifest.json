@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-06T06:33:42+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.64.3/qosha-layer.zip",
+     "sha256": "40f374e3c3c22c7b895aebc09525e5ade92cdeb01ece3d05b89caac15b8a185a",
+     "size": 26078034
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha picks your AI's newest model as soon as you connect it. Home and Chat stay still while they load, and a click outside the Connect your AI panel closes it and goes where you clicked.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.64.3"
+  },
+  {
    "created": "2026-12-06T05:08:08+00:00",
    "files": [
     {
@@ -91,28 +108,10 @@
     "ren-mac"
    ],
    "version": "1.20.63.1"
-  },
-  {
-   "created": "2026-12-05T22:51:19+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.63/qosha-layer.zip",
-     "sha256": "2ce79dc635fa7e3f2ddb06bee1bff460d557243ad514892f7a6fed349b3749a5",
-     "size": 26069029
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "After an update you started, Qosha no longer pulls its window over the app you are using; its taskbar button flashes until you open it.",
-   "rings": [
-    "renato",
-    "everyone"
-   ],
-   "version": "1.20.63"
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T05:08:08+00:00",
+ "updated": "2026-12-06T06:33:42+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
