@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-06T14:00:34+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.65/qosha-layer.zip",
+     "sha256": "fec1afa412fa693c2b88ec57628822d1fd898f5095e271bacc7a44072bff2b4b",
+     "size": 26079590
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Connecting your AI picks its newest model. Home and Chat open at once. A click outside the Connect your AI panel closes it and never presses a button under it.",
+   "rings": [
+    "renato"
+   ],
+   "version": "1.20.65"
+  },
+  {
    "created": "2026-12-06T07:53:23+00:00",
    "files": [
     {
@@ -91,27 +108,10 @@
     "everyone"
    ],
    "version": "1.20.64"
-  },
-  {
-   "created": "2026-12-06T01:13:34+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.63.4/qosha-layer.zip",
-     "sha256": "3f12b8ee64dbb9c8bf3dcb5f6283f4a312369336afcc9f9f5bf2c7054fa9fb03",
-     "size": 26070761
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Cards name the file in simple steps; a clearer loading screen and declined line; Home suggestions never read twice.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.63.4"
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T07:53:23+00:00",
+ "updated": "2026-12-06T14:00:34+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
