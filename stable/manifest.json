@@ -37,7 +37,8 @@
    "notes": "Qosha can replace text in your own Google Docs, after a card that shows each change. Always allow now works for it.",
    "rings": [
     "test-pc",
-    "renato"
+    "renato",
+    "everyone"
    ],
    "version": "1.20.67"
   },
@@ -112,7 +113,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T23:58:44+00:00",
+ "updated": "2026-12-06T23:59:12+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
