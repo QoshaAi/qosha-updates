@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-07T04:23:59+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.5/qosha-layer.zip",
+     "sha256": "7ce24e772a15ccfdd35d4a326f8c5d5cb276e986368e5f7dc6817e8080b4b676",
+     "size": 28603749
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha's Chrome side panel: a chat beside the page you have open in Chrome.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.5"
+  },
+  {
    "created": "2026-12-07T02:22:07+00:00",
    "files": [
     {
@@ -92,27 +109,10 @@
     "test-pc"
    ],
    "version": "1.20.66.6"
-  },
-  {
-   "created": "2026-12-06T21:09:02+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.66.5/qosha-layer.zip",
-     "sha256": "0c77fc0ca6497418d116f4ee2a67bc88e26a5e222e78005119690170dbe754b7",
-     "size": 26137141
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "A new side chat uses the main assistant you just picked. Qosha can replace text in your own Google Docs, after you approve it.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.66.5"
   }
  ],
  "schema": 1,
- "updated": "2026-12-07T02:22:07+00:00",
+ "updated": "2026-12-07T04:23:59+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
