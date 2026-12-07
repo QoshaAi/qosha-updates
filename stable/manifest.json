@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-07T00:13:43+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.2/qosha-layer.zip",
+     "sha256": "46748d1ab4bffd1e57bbb1c7355b4165501e40187c88a4e913b6b678c0da5840",
+     "size": 28600748
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha's Chrome side panel: a chat beside the page you have open in Chrome.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.2"
+  },
+  {
    "created": "2026-12-06T23:51:16+00:00",
    "files": [
     {
@@ -92,28 +109,10 @@
     "ren-mac"
    ],
    "version": "1.20.66.1"
-  },
-  {
-   "created": "2026-12-06T21:00:43+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.66/qosha-layer.zip",
-     "sha256": "74dca65efd7cf8043b1dddfca1c1a53ef598ffc1de10ffc9292d66652e602744",
-     "size": 26123387
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "The Ask Qosha box is in place as soon as Home opens. Home and Chat show the Qosha logo right away on a new computer. Setup repeats less work.",
-   "rings": [
-    "renato",
-    "everyone"
-   ],
-   "version": "1.20.66"
   }
  ],
  "schema": 1,
- "updated": "2026-12-06T23:59:12+00:00",
+ "updated": "2026-12-07T00:13:43+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
