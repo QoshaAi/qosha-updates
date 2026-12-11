@@ -18,6 +18,9 @@
    ],
    "min_engine": "0.23.2",
    "notes": "Right after Qosha opens, a change to a conversation now waits until Qosha is ready (with a short 'Qosha is starting up' message) instead of failing.",
+   "notes_i18n": {
+    "pt-br": "Logo depois que o Qosha abre, uma altera\u00e7\u00e3o em uma conversa agora espera o Qosha ficar pronto (com uma mensagem curta 'O Qosha est\u00e1 iniciando') em vez de falhar."
+   },
    "rings": [
     "test-pc",
     "ren-mac",
@@ -114,7 +117,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-11T03:02:47+00:00",
+ "updated": "2026-12-11T03:03:54+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
