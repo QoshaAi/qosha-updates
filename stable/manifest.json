@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-24T23:17:13+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.37/qosha-layer.zip",
+     "sha256": "9e97fa99d761ba99e0aec5cedace9c701bf98b3d7f9f6c8d4fb25eb1fdd0e348",
+     "size": 28824812
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Approval cards stay readable, a double press approves only one thing, a message is not sent twice after a lost connection, and Qosha asks before it changes its own files.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.37"
+  },
+  {
    "created": "2026-12-24T19:18:59+00:00",
    "files": [
     {
@@ -94,24 +111,6 @@
    "version": "1.20.67.31"
   },
   {
-   "created": "2026-12-24T10:25:59+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.30/qosha-layer.zip",
-     "sha256": "5c06eec667d6743a50ef61f7255fe1333c80e8be6c1e0242f93c9f92816dfa0d",
-     "size": 28752042
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Updates say what they wait for. Unsent text and files stay with their chat. Cards wait until you return. Spelling suggestions open right away. Deleting asks first, by name. Scripts show on their card.",
-   "rings": [
-    "test-pc",
-    "renato"
-   ],
-   "version": "1.20.67.30"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -154,7 +153,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-24T19:18:59+00:00",
+ "updated": "2026-12-24T23:17:13+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
