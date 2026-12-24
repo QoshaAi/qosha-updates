@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-24T00:00:10+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.25/qosha-layer.zip",
+     "sha256": "918c092e73fa22b778fd1d16ca81598d96b81159e0d4e4e79e5c539d9cf2c2a1",
+     "size": 28696869
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Check ChatGPT status in AI accounts. Add a Meet link to an event, review longer Gmail messages and right-click a misspelled word on Windows. Updated help for editing private Google Docs.",
+   "rings": [
+    "renato"
+   ],
+   "version": "1.20.67.25"
+  },
+  {
    "created": "2026-12-22T21:23:16+00:00",
    "files": [
     {
@@ -143,7 +160,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-23T02:01:10+00:00",
+ "updated": "2026-12-24T00:00:10+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
