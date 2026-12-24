@@ -19,7 +19,8 @@
    "min_engine": "0.23.2",
    "notes": "Updates finish even when Qosha was opened twice. If an update fails, Qosha says so. Fewer lost words and steadier lists.",
    "rings": [
-    "test-pc"
+    "test-pc",
+    "renato"
    ],
    "version": "1.20.67.31"
   },
@@ -152,7 +153,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-24T12:48:03+00:00",
+ "updated": "2026-12-24T13:13:14+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
