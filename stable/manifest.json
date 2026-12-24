@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-24T10:25:59+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.30/qosha-layer.zip",
+     "sha256": "5c06eec667d6743a50ef61f7255fe1333c80e8be6c1e0242f93c9f92816dfa0d",
+     "size": 28752042
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Updates say what they wait for. Unsent text and files stay with their chat. Cards wait until you return. Spelling suggestions open right away. Deleting asks first, by name. Scripts show on their card.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.30"
+  },
+  {
    "created": "2026-12-24T09:28:34+00:00",
    "files": [
     {
@@ -143,7 +160,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-24T09:28:34+00:00",
+ "updated": "2026-12-24T10:25:59+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
