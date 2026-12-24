@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-24T19:18:59+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.36/qosha-layer.zip",
+     "sha256": "630a4e95b87b17a98aa04d7ac3e7c66a0c69cc6764b84bfd0102065b51159fa4",
+     "size": 28814323
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Rename and delete chats, faster start, steadier updates. For safety, Google changes ask you once more, also for scheduled tasks; then \"Always allow\" is remembered per account.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.36"
+  },
+  {
    "created": "2026-12-24T16:04:42+00:00",
    "files": [
     {
@@ -95,23 +112,6 @@
    "version": "1.20.67.30"
   },
   {
-   "created": "2026-12-24T09:28:34+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.29/qosha-layer.zip",
-     "sha256": "1e315980a0021fb342e103b433eff0f94e32661147b2b9d07310af081e0319c3",
-     "size": 28749779
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Unsent files stay with their chat. Waiting approvals come back when you return. Scripts show on their card. Deleting tasks and automations by asking works.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.67.29"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -154,7 +154,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-24T17:03:25+00:00",
+ "updated": "2026-12-24T19:18:59+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
