@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-24T09:28:34+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.29/qosha-layer.zip",
+     "sha256": "1e315980a0021fb342e103b433eff0f94e32661147b2b9d07310af081e0319c3",
+     "size": 28749779
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Unsent files stay with their chat. Waiting approvals come back when you return. Scripts show on their card. Deleting tasks and automations by asking works.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.29"
+  },
+  {
    "created": "2026-12-24T07:53:08+00:00",
    "files": [
     {
@@ -106,23 +123,6 @@
    "version": "1.20.67.13"
   },
   {
-   "created": "2026-12-07T04:23:59+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.5/qosha-layer.zip",
-     "sha256": "7ce24e772a15ccfdd35d4a326f8c5d5cb276e986368e5f7dc6817e8080b4b676",
-     "size": 28603749
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha's Chrome side panel: a chat beside the page you have open in Chrome.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.67.5"
-  },
-  {
    "created": "2026-12-06T23:50:38+00:00",
    "files": [
     {
@@ -143,7 +143,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-24T07:53:08+00:00",
+ "updated": "2026-12-24T09:28:34+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
