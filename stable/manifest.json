@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-24T16:04:42+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.35/qosha-layer.zip",
+     "sha256": "609fd8d229b3a63724e2cc1ef34c18d8132f6a231520515bbe14754eec67d10d",
+     "size": 28779684
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Text you typed on Home stays after an update. Right-click spelling also works in New task and Search, and the space bar no longer pastes.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.35"
+  },
+  {
    "created": "2026-12-24T15:03:57+00:00",
    "files": [
     {
@@ -94,23 +111,6 @@
    "version": "1.20.67.29"
   },
   {
-   "created": "2026-12-24T07:53:08+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.28/qosha-layer.zip",
-     "sha256": "a7e1fa579f6c2ec724cfbf0dfc6632e3406062a445a67f59fecca736fafea088",
-     "size": 28740765
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Your words and files stay with you, deleting always asks and names what goes, your own changes survive updates, and Google emails your meeting guests.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.67.28"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -153,7 +153,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-24T15:03:57+00:00",
+ "updated": "2026-12-24T16:04:42+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
