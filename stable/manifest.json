@@ -19,7 +19,8 @@
    "min_engine": "0.23.2",
    "notes": "Updates say what they wait for. Unsent text and files stay with their chat. Cards wait until you return. Spelling suggestions open right away. Deleting asks first, by name. Scripts show on their card.",
    "rings": [
-    "test-pc"
+    "test-pc",
+    "renato"
    ],
    "version": "1.20.67.30"
   },
@@ -160,7 +161,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-24T10:25:59+00:00",
+ "updated": "2026-12-24T11:09:54+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
