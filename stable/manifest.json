@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-24T07:53:08+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.28/qosha-layer.zip",
+     "sha256": "a7e1fa579f6c2ec724cfbf0dfc6632e3406062a445a67f59fecca736fafea088",
+     "size": 28740765
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Your words and files stay with you, deleting always asks and names what goes, your own changes survive updates, and Google emails your meeting guests.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.28"
+  },
+  {
    "created": "2026-12-24T05:04:20+00:00",
    "files": [
     {
@@ -106,23 +123,6 @@
    "version": "1.20.67.5"
   },
   {
-   "created": "2026-12-07T02:22:07+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.4/qosha-layer.zip",
-     "sha256": "265c8bca66f9b173afc4bc6dec9fc4372cc2c189b9c7f12077341928e889f0ca",
-     "size": 28602505
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha's Chrome side panel: a chat beside the page you have open in Chrome.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.67.4"
-  },
-  {
    "created": "2026-12-06T23:50:38+00:00",
    "files": [
     {
@@ -143,7 +143,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-24T05:04:20+00:00",
+ "updated": "2026-12-24T07:53:08+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
