@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-24T14:21:53+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.33/qosha-layer.zip",
+     "sha256": "86aef9a1b9344c692c8a4ba985efbb8880421915fb863b458a6e2440cbda3996",
+     "size": 28776989
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Text you have not sent stays in Home's box, the side chat and a new chat. The side chat reopens where you left it and follows light and dark. A new chat uses the main AI you chose.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.33"
+  },
+  {
    "created": "2026-12-24T12:48:03+00:00",
    "files": [
     {
@@ -94,23 +111,6 @@
    "version": "1.20.67.27"
   },
   {
-   "created": "2026-12-24T00:00:10+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.25/qosha-layer.zip",
-     "sha256": "918c092e73fa22b778fd1d16ca81598d96b81159e0d4e4e79e5c539d9cf2c2a1",
-     "size": 28696869
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Check ChatGPT status in AI accounts. Add a Meet link to an event, review longer Gmail messages and right-click a misspelled word on Windows. Updated help for editing private Google Docs.",
-   "rings": [
-    "renato"
-   ],
-   "version": "1.20.67.25"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -153,7 +153,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-24T13:13:14+00:00",
+ "updated": "2026-12-24T14:21:53+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
