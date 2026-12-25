@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-25T17:42:55+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.43/qosha-layer.zip",
+     "sha256": "75c8ec7969511c080d5474b5dbcc96d93fd8d408cd1901dfb1d621e36a0c7f0f",
+     "size": 28975362
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Asks before replacing a file in one-line files, the edit tool, saved scripts and more zip steps. Edits changed files again on Windows. Stop with an open question. Long project instructions.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.43"
+  },
+  {
    "created": "2026-12-25T14:07:11+00:00",
    "files": [
     {
@@ -93,24 +110,6 @@
    "version": "1.20.67.38"
   },
   {
-   "created": "2026-12-24T23:17:13+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.37/qosha-layer.zip",
-     "sha256": "9e97fa99d761ba99e0aec5cedace9c701bf98b3d7f9f6c8d4fb25eb1fdd0e348",
-     "size": 28824812
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Rename and delete chats, clearer approvals, faster start, better dictation, all-day events, safer calendar changes, and text kept if the connection drops. The full list is in your email.",
-   "rings": [
-    "test-pc",
-    "renato"
-   ],
-   "version": "1.20.67.37"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -153,7 +152,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-25T14:07:11+00:00",
+ "updated": "2026-12-25T17:42:55+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
