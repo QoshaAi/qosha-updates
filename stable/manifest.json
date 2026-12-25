@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-25T11:09:50+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.40/qosha-layer.zip",
+     "sha256": "eced4d21eaed922628f741468cbcae4d5987eed73267069dbcb6c677fdbbaa15",
+     "size": 28913268
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Fixes from .39 tests: unzip and copy ask before replacing your file; Desktop in OneDrive found; typing kept at the chat list; take back a permission in chat; clean updates.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.40"
+  },
+  {
    "created": "2026-12-25T08:34:28+00:00",
    "files": [
     {
@@ -95,23 +112,6 @@
    "version": "1.20.67.35"
   },
   {
-   "created": "2026-12-24T15:03:57+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.34/qosha-layer.zip",
-     "sha256": "cf2d4f785e2d753e3630b35e794d3762523d49917fab09f01e711e2403b8c266",
-     "size": 28779136
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Every new meeting with guests gets a Google Meet link, and the approval card says so. Asking twice for the same meeting never invites guests twice.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.67.34"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -154,7 +154,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-25T08:34:28+00:00",
+ "updated": "2026-12-25T11:09:50+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
