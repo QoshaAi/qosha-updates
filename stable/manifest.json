@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-25T08:34:28+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.39/qosha-layer.zip",
+     "sha256": "5caf3c64f300bab8185d749985a62e56c82acb8031cebbc6309a82ac8179316a",
+     "size": 28872668
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Automations use the new version right after an update. Faster updates on Windows. Long commands arrive whole. Asks in many more cases before replacing a file. Short scripts are shown word for word.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.39"
+  },
+  {
    "created": "2026-12-25T04:39:19+00:00",
    "files": [
     {
@@ -95,23 +112,6 @@
    "version": "1.20.67.34"
   },
   {
-   "created": "2026-12-24T14:21:53+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.33/qosha-layer.zip",
-     "sha256": "86aef9a1b9344c692c8a4ba985efbb8880421915fb863b458a6e2440cbda3996",
-     "size": 28776989
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Text you have not sent stays in Home's box, the side chat and a new chat. The side chat reopens where you left it and follows light and dark. A new chat uses the main AI you chose.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.67.33"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -154,7 +154,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-25T06:06:59+00:00",
+ "updated": "2026-12-25T08:34:28+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
