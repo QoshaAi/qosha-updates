@@ -17,7 +17,7 @@
     }
    ],
    "min_engine": "0.23.2",
-   "notes": "Asks before replacing a file in one-line files, the edit tool, saved scripts and more zip steps. Edits changed files again on Windows. Stop with an open question. Long project instructions.",
+   "notes": "Asks before replacing your files when unzipping or copying. Edits files you changed by hand again. Stop works while a question is open. Long project instructions stay whole. Clearer cards.",
    "rings": [
     "test-pc"
    ],
@@ -152,7 +152,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-25T17:42:55+00:00",
+ "updated": "2026-12-25T19:32:29+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
