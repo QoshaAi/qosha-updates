@@ -17,7 +17,7 @@
     }
    ],
    "min_engine": "0.23.2",
-   "notes": "Approval cards stay readable, a double press approves only one thing, a message is not sent twice after a lost connection, and Qosha asks before it changes its own files.",
+   "notes": "Rename and delete chats, clearer approvals, faster start, better dictation, all-day events, safer calendar changes, and text kept if the connection drops. The full list is in your email.",
    "rings": [
     "test-pc"
    ],
@@ -153,7 +153,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-24T23:17:13+00:00",
+ "updated": "2026-12-25T00:02:24+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
