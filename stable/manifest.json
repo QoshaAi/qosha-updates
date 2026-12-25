@@ -3,7 +3,7 @@
   "test-pc"
  ],
  "channel": "stable",
- "paused": false,
+ "paused": true,
  "product": "qosha",
  "releases": [
   {
@@ -153,7 +153,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-25T19:33:48+00:00",
+ "updated": "2026-12-25T21:47:55+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
