@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-25T04:39:19+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.38/qosha-layer.zip",
+     "sha256": "d953fc6eb19332c2ec6e7c94d521f8fb8f2fa26ba452dd627f0d476c5894ac3b",
+     "size": 28839631
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha asks before replacing your files. Reply drafts with every AI and keeps what you typed. Qosha no longer repeats your message by itself. Text in an email can't open your files.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.38"
+  },
+  {
    "created": "2026-12-24T23:17:13+00:00",
    "files": [
     {
@@ -94,24 +111,6 @@
    "version": "1.20.67.33"
   },
   {
-   "created": "2026-12-24T12:48:03+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.31/qosha-layer.zip",
-     "sha256": "9a8d435f69f4d58b0010857e9228e8f77d8b27312685d9cb37d0121ec12b2bbb",
-     "size": 28773304
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Updates finish even when Qosha was opened twice. If an update fails, Qosha says so. Fewer lost words and steadier lists.",
-   "rings": [
-    "test-pc",
-    "renato"
-   ],
-   "version": "1.20.67.31"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -154,7 +153,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-25T00:08:01+00:00",
+ "updated": "2026-12-25T04:39:19+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
