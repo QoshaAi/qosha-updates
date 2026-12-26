@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-26T03:06:43+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.46/qosha-layer.zip",
+     "sha256": "d324a7517192393a27f8f48e339a369bec68b273edfa46e4abe52661b5670e64",
+     "size": 29001586
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Updates finish on slow computers. A small window shows the percentage, the time left and what Qosha is doing. If an update fails, Qosha goes back by itself and says so.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.46"
+  },
+  {
    "created": "2026-12-25T17:42:55+00:00",
    "files": [
     {
@@ -93,24 +110,6 @@
    "version": "1.20.67.39"
   },
   {
-   "created": "2026-12-25T04:39:19+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.38/qosha-layer.zip",
-     "sha256": "d953fc6eb19332c2ec6e7c94d521f8fb8f2fa26ba452dd627f0d476c5894ac3b",
-     "size": 28839631
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Saving an attachment keeps your old file unless you ask to replace it. Reply drafts with every AI and keeps what you typed. Qosha no longer repeats your message. Email text can't open your files.",
-   "rings": [
-    "test-pc",
-    "renato"
-   ],
-   "version": "1.20.67.38"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -153,7 +152,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-25T21:47:55+00:00",
+ "updated": "2026-12-26T03:06:43+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
