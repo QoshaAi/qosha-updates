@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-26T19:03:05+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.56/qosha-layer.zip",
+     "sha256": "9f220b49921c2aab6468f8feb32425efab8ffec11ec6b4fa41375ad21f7719ac",
+     "size": 29065021
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "The AI you pick and the words you type stay after a reload. Home checks before it says nothing needs you. The Chrome panel keeps unsent words. A declined step stays visible. Keys stay hidden.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.56"
+  },
+  {
    "created": "2026-12-26T15:53:29+00:00",
    "files": [
     {
@@ -95,23 +112,6 @@
    "version": "1.20.67.41"
   },
   {
-   "created": "2026-12-25T11:09:50+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.40/qosha-layer.zip",
-     "sha256": "eced4d21eaed922628f741468cbcae4d5987eed73267069dbcb6c677fdbbaa15",
-     "size": 28913268
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Fixes from .39 tests: unzip and copy ask before replacing your file; Desktop in OneDrive found; typing kept at the chat list; take back a permission in chat; clean updates.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.67.40"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -154,7 +154,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-26T15:55:58+00:00",
+ "updated": "2026-12-26T19:03:05+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
