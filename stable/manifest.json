@@ -19,7 +19,8 @@
    "min_engine": "0.23.2",
    "notes": "Updates finish on slow computers. A small window shows the percentage, the time left and what Qosha is doing. If an update fails, Qosha goes back by itself and says so.",
    "rings": [
-    "test-pc"
+    "test-pc",
+    "renato"
    ],
    "version": "1.20.67.46"
   },
@@ -152,7 +153,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-26T03:06:43+00:00",
+ "updated": "2026-12-26T03:08:13+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
