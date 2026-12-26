@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-26T23:47:40+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.59/qosha-layer.zip",
+     "sha256": "2027597cd849618c9e721cdc2f73df68389d6a9843ed3515d84d916c4479d301",
+     "size": 29093697
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha now asks before a script deletes files, and says which AI really runs an automation. Notices about your own changes are correct. Next: change Qosha's look yourself.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.59"
+  },
+  {
    "created": "2026-12-26T19:03:05+00:00",
    "files": [
     {
@@ -96,23 +113,6 @@
    "version": "1.20.67.42"
   },
   {
-   "created": "2026-12-25T12:49:10+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.41/qosha-layer.zip",
-     "sha256": "bf70b253e707922995aac011d588dfb794b2f34639f6c0a71daa9324819c72b3",
-     "size": 28925488
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Replacing a file: the card names the right file and folder, and shows them above the script, also for unzip and copy with a script. Everything else is as in 1.20.67.40.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.67.41"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -155,7 +155,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-26T20:21:38+00:00",
+ "updated": "2026-12-26T23:47:40+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
