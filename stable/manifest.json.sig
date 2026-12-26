@@ -1,1 +1,1 @@
-{"alg": "ed25519", "key_id": "3b379198e50e171e", "sig": "TKf1vI1eCPWNq5wuxGaLS5Gu3BOOd3QGtzXDxRtSMZSKd8jO47Xq+uBY7SfCtaIkAuf86HpqQrzIxz1nATUEAg=="}
+{"alg": "ed25519", "key_id": "3b379198e50e171e", "sig": "u10kvLipbIHrHncc6A6iJw/ls6Ly4uFl8fZmwNDSs9G33vlel5OnPuU8v0JSBY/81BJ+7wDGyB4a5pXxzxZ3DQ=="}
