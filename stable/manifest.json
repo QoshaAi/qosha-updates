@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-26T15:53:29+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.55/qosha-layer.zip",
+     "sha256": "d47aebfee2482d99ab6e3c53a28d72db302d08929f3f67a025424a3a7e244554",
+     "size": 29038017
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "A Gemini chat that gets too long now stops and says so, so nothing is sent twice. Your own changes stay after an update. Meetings keep your calendar's hour. Unsent replies are on Home, with Remove.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.55"
+  },
+  {
    "created": "2026-12-26T03:06:43+00:00",
    "files": [
     {
@@ -94,23 +111,6 @@
    "version": "1.20.67.40"
   },
   {
-   "created": "2026-12-25T08:34:28+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.39/qosha-layer.zip",
-     "sha256": "5caf3c64f300bab8185d749985a62e56c82acb8031cebbc6309a82ac8179316a",
-     "size": 28872668
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Automations use the new version right after an update. Faster updates on Windows. Long commands arrive whole. Asks in many more cases before replacing a file. Short scripts are shown word for word.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.67.39"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -153,7 +153,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-26T03:12:30+00:00",
+ "updated": "2026-12-26T15:53:29+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
