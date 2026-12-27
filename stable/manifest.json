@@ -17,7 +17,7 @@
     }
    ],
    "min_engine": "0.23.2",
-   "notes": "Edit Google Docs and Sheets, move and rename files and folders in Google Drive. Sending a file always asks first. Mail search says when it isn't sure. Earlier changes to Qosha stay.",
+   "notes": "Edit Google Docs and Sheets, move and rename files and folders in Google Drive. A command that sends your file out asks first; scripts may not yet. Your earlier changes to Qosha stay.",
    "rings": [
     "test-pc",
     "renato"
@@ -157,7 +157,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-27T08:01:34+00:00",
+ "updated": "2026-12-27T08:03:01+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
