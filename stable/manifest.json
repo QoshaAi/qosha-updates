@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-27T19:42:15+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.69/qosha-layer.zip",
+     "sha256": "4e53dc90f0bc1b6a3c0e567d87192c824707d7ab291c773fa2e3ec819ce1f208",
+     "size": 29350138
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha asks before more kinds of deleting, sending and publishing, and the card shows every file or says it can't. Upload files to Drive, move many at once, end sharing, change repeating meetings.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.69"
+  },
+  {
    "created": "2026-12-27T10:20:19+00:00",
    "files": [
     {
@@ -96,24 +113,6 @@
    "version": "1.20.67.56"
   },
   {
-   "created": "2026-12-26T15:53:29+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.55/qosha-layer.zip",
-     "sha256": "d47aebfee2482d99ab6e3c53a28d72db302d08929f3f67a025424a3a7e244554",
-     "size": 29038017
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "A Gemini chat that gets too long now stops and says so, so nothing is sent twice. Your own changes stay after an update. Meetings keep your calendar's hour. Unsent replies are on Home, with Remove.",
-   "rings": [
-    "test-pc",
-    "renato"
-   ],
-   "version": "1.20.67.55"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -156,7 +155,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-27T10:20:19+00:00",
+ "updated": "2026-12-27T19:42:15+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
