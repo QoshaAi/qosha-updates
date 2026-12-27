@@ -17,7 +17,7 @@
     }
    ],
    "min_engine": "0.23.2",
-   "notes": "Qosha asks before more kinds of deleting, sending and publishing, and the card shows every file or says it can't. Upload files to Drive, move many at once, end sharing, change repeating meetings.",
+   "notes": "Qosha asks before more kinds of deleting, sending and publishing, and the card shows every file or says it can't. Upload files to Drive, end someone's access, change a link's words in Docs.",
    "rings": [
     "test-pc"
    ],
@@ -155,7 +155,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-27T19:42:15+00:00",
+ "updated": "2026-12-27T19:46:23+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
