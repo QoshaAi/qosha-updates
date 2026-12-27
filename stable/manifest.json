@@ -19,7 +19,8 @@
    "min_engine": "0.23.2",
    "notes": "Qosha now asks before a script deletes files, and says which AI really runs an automation. Notices about your own changes are correct. Next: change Qosha's look yourself.",
    "rings": [
-    "test-pc"
+    "test-pc",
+    "renato"
    ],
    "version": "1.20.67.59"
   },
@@ -155,7 +156,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-26T23:47:40+00:00",
+ "updated": "2026-12-27T00:03:44+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
