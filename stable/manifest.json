@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-27T07:58:27+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.65/qosha-layer.zip",
+     "sha256": "a19228af444738280265a8da82a54585f735ad293de52cf9f9437cb295a48c4f",
+     "size": 29233976
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Edit Google Docs and Sheets, move and rename files and folders in Google Drive. Sending a file always asks first. Mail search says when it isn't sure. Earlier changes to Qosha stay.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.65"
+  },
+  {
    "created": "2026-12-27T05:07:55+00:00",
    "files": [
     {
@@ -97,24 +114,6 @@
    "version": "1.20.67.46"
   },
   {
-   "created": "2026-12-25T17:42:55+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.43/qosha-layer.zip",
-     "sha256": "75c8ec7969511c080d5474b5dbcc96d93fd8d408cd1901dfb1d621e36a0c7f0f",
-     "size": 28975362
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Asks before replacing your files when unzipping or copying. Edits files you changed by hand again. Stop works while a question is open. Long project instructions stay whole. Clearer cards.",
-   "rings": [
-    "test-pc",
-    "renato"
-   ],
-   "version": "1.20.67.43"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -157,7 +156,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-27T05:18:29+00:00",
+ "updated": "2026-12-27T07:58:27+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
