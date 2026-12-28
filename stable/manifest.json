@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-28T04:05:17+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.71/qosha-layer.zip",
+     "sha256": "e5e5744ff3589a0311866877d36c7b14b0c3705c89b6c032e9e8de8d38418a7f",
+     "size": 29363758
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha asks before more commands that move files to the Recycle Bin, and shows refunds sent through a web address as payments. Email times follow your computer's clock.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.71"
+  },
+  {
    "created": "2026-12-28T01:34:10+00:00",
    "files": [
     {
@@ -96,24 +113,6 @@
    "version": "1.20.67.60"
   },
   {
-   "created": "2026-12-26T23:47:40+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.59/qosha-layer.zip",
-     "sha256": "2027597cd849618c9e721cdc2f73df68389d6a9843ed3515d84d916c4479d301",
-     "size": 29093697
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha now asks before a script deletes files, and says which AI really runs an automation. Notices about your own changes are correct. Next: change Qosha's look yourself.",
-   "rings": [
-    "test-pc",
-    "renato"
-   ],
-   "version": "1.20.67.59"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -156,7 +155,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-28T01:35:45+00:00",
+ "updated": "2026-12-28T04:05:17+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
