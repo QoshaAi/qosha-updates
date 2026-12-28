@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-28T09:23:39+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.72/qosha-layer.zip",
+     "sha256": "7cf2a8586256bc88649cf87e55e21f177be0b5b0a3825c2f36c385f0def833f9",
+     "size": 29365485
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha asks first in more cases when one command uploads, publishes or deletes many files that a search found.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.72"
+  },
+  {
    "created": "2026-12-28T04:05:17+00:00",
    "files": [
     {
@@ -96,24 +113,6 @@
    "version": "1.20.67.65"
   },
   {
-   "created": "2026-12-27T05:07:55+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.60/qosha-layer.zip",
-     "sha256": "afcdd0926d6fe5051a4e60e89a6024306a301cc9aeceae24f2258a64b0464f10",
-     "size": 29156860
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Change Qosha yourself: ask for new sizes, fonts or colors, or have it find and fix a bug. One card, and you can take it back. New: Problem report for your own AI. Your changes stay when Qosha updates.",
-   "rings": [
-    "test-pc",
-    "renato"
-   ],
-   "version": "1.20.67.60"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -156,7 +155,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-28T04:06:25+00:00",
+ "updated": "2026-12-28T09:23:39+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
