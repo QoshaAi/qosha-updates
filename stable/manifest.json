@@ -17,7 +17,7 @@
     }
    ],
    "min_engine": "0.23.2",
-   "notes": "Qosha asks first in more cases when one command uploads, publishes or deletes many files that a search found.",
+   "notes": "Qosha asks first in more cases when one command uploads or deletes many files that a search found.",
    "rings": [
     "test-pc",
     "renato"
@@ -156,7 +156,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-28T09:24:35+00:00",
+ "updated": "2026-12-28T09:26:26+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
