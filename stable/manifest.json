@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-28T01:34:10+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.70/qosha-layer.zip",
+     "sha256": "55ac000b8f5848160d715c88b79172babacdc786619dd65184656e752dce1be0",
+     "size": 29360371
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha asks first, or refuses, when a program would send or change things in Google or Slack, or make payments. Delete cards name files in more cases.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.70"
+  },
+  {
    "created": "2026-12-27T19:42:15+00:00",
    "files": [
     {
@@ -96,24 +113,6 @@
    "version": "1.20.67.59"
   },
   {
-   "created": "2026-12-26T19:03:05+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.56/qosha-layer.zip",
-     "sha256": "9f220b49921c2aab6468f8feb32425efab8ffec11ec6b4fa41375ad21f7719ac",
-     "size": 29065021
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "The AI you pick and the words you type stay after a reload. Home checks before it says nothing needs you. The Chrome panel keeps unsent words. A declined step stays visible. Keys stay hidden.",
-   "rings": [
-    "test-pc",
-    "renato"
-   ],
-   "version": "1.20.67.56"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -156,7 +155,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-27T19:58:30+00:00",
+ "updated": "2026-12-28T01:34:10+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
