@@ -19,7 +19,8 @@
    "min_engine": "0.23.2",
    "notes": "Qosha asks before more commands that move files to the Recycle Bin, and shows refunds sent through a web address as payments. Email times follow your computer's clock.",
    "rings": [
-    "test-pc"
+    "test-pc",
+    "renato"
    ],
    "version": "1.20.67.71"
   },
@@ -155,7 +156,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-28T04:05:17+00:00",
+ "updated": "2026-12-28T04:06:25+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
