@@ -19,7 +19,8 @@
    "min_engine": "0.23.2",
    "notes": "Qosha asks first, or refuses, when a program would send or change things in Google or Slack, or make payments. Delete cards name files in more cases.",
    "rings": [
-    "test-pc"
+    "test-pc",
+    "renato"
    ],
    "version": "1.20.67.70"
   },
@@ -155,7 +156,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-28T01:34:10+00:00",
+ "updated": "2026-12-28T01:35:45+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
