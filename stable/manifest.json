@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-29T16:17:51+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.75/qosha-layer.zip",
+     "sha256": "fdc96b1d02c78b65d45c13c21b52203f7a06291cc65c81e85df017dc75b420db",
+     "size": 29382962
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Qosha now asks first when one command would search for files and write over all of them.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.75"
+  },
+  {
    "created": "2026-12-29T10:44:28+00:00",
    "files": [
     {
@@ -97,24 +114,6 @@
    "version": "1.20.67.70"
   },
   {
-   "created": "2026-12-27T19:42:15+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.69/qosha-layer.zip",
-     "sha256": "4e53dc90f0bc1b6a3c0e567d87192c824707d7ab291c773fa2e3ec819ce1f208",
-     "size": 29350138
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha asks before more kinds of deleting, sending and publishing, and its cards name the files in more cases. Upload files to Drive, end someone's access, change a link's words in Docs.",
-   "rings": [
-    "test-pc",
-    "renato"
-   ],
-   "version": "1.20.67.69"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -157,7 +156,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-29T10:47:24+00:00",
+ "updated": "2026-12-29T16:17:51+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
