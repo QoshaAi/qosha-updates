@@ -19,7 +19,8 @@
    "min_engine": "0.23.2",
    "notes": "You can type while Qosha is still starting. Long documents fit on the approval card, small sums are answered without one, and an update that was cut off is cleaned up.",
    "rings": [
-    "test-pc"
+    "test-pc",
+    "renato"
    ],
    "version": "1.20.67.74"
   },
@@ -156,7 +157,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-29T10:44:28+00:00",
+ "updated": "2026-12-29T10:47:24+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
