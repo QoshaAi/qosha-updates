@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-29T05:12:57+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.73/qosha-layer.zip",
+     "sha256": "a1f10b92ef623b203d18eadb14a2b9f6b5a66fe6c1c58acfe288badd10ed5fcf",
+     "size": 29371944
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Searches inside a folder you name are no longer refused by mistake. Qosha also asks first when a script moves files to the Recycle Bin, and says so when it could not read every part of a step.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.73"
+  },
+  {
    "created": "2026-12-28T09:23:39+00:00",
    "files": [
     {
@@ -96,24 +113,6 @@
    "version": "1.20.67.66"
   },
   {
-   "created": "2026-12-27T07:58:27+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.65/qosha-layer.zip",
-     "sha256": "a19228af444738280265a8da82a54585f735ad293de52cf9f9437cb295a48c4f",
-     "size": 29233976
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Edit Google Docs and Sheets, move and rename files and folders in Google Drive. A command that sends your file out asks first; scripts may not yet. Your earlier changes to Qosha stay.",
-   "rings": [
-    "test-pc",
-    "renato"
-   ],
-   "version": "1.20.67.65"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -156,7 +155,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-28T09:26:26+00:00",
+ "updated": "2026-12-29T05:12:57+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
