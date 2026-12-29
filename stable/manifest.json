@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-29T10:44:28+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.74/qosha-layer.zip",
+     "sha256": "251aa8771e4454a29c265345879184963bff30f67105f46cf177ee1c51af1008",
+     "size": 29376509
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "You can type while Qosha is still starting. Long documents fit on the approval card, small sums are answered without one, and an update that was cut off is cleaned up.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.74"
+  },
+  {
    "created": "2026-12-29T05:12:57+00:00",
    "files": [
     {
@@ -97,23 +114,6 @@
    "version": "1.20.67.69"
   },
   {
-   "created": "2026-12-27T10:20:19+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.66/qosha-layer.zip",
-     "sha256": "963a2fd8ccaa45cc5551bf0b4ca55c937fcd1c99c5dbbf4d3ace63155de76572",
-     "size": 29241329
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "A Recycle Bin card names files only when Qosha is sure which ones go; if not, it says so. Changing the words of a link in a Google Doc keeps the link.",
-   "rings": [
-    "test-pc"
-   ],
-   "version": "1.20.67.66"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -156,7 +156,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-29T05:19:40+00:00",
+ "updated": "2026-12-29T10:44:28+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
