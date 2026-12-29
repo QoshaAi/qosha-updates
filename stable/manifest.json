@@ -7,6 +7,23 @@
  "product": "qosha",
  "releases": [
   {
+   "created": "2026-12-29T23:56:03+00:00",
+   "files": [
+    {
+     "name": "qosha-layer.zip",
+     "path": "files/1.20.67.78/qosha-layer.zip",
+     "sha256": "de6f9091667e78d04a469685b64281c2f0ed1d0227f82372fdc4fdb96f7f4fe5",
+     "size": 29383821
+    }
+   ],
+   "min_engine": "0.23.2",
+   "notes": "Email and meeting invites work again if an old Google file of Qosha was still in use. Qosha now uses its own files for these after every update. If you changed one, your copy is saved.",
+   "rings": [
+    "test-pc"
+   ],
+   "version": "1.20.67.78"
+  },
+  {
    "created": "2026-12-29T16:17:51+00:00",
    "files": [
     {
@@ -97,24 +114,6 @@
    "version": "1.20.67.71"
   },
   {
-   "created": "2026-12-28T01:34:10+00:00",
-   "files": [
-    {
-     "name": "qosha-layer.zip",
-     "path": "files/1.20.67.70/qosha-layer.zip",
-     "sha256": "55ac000b8f5848160d715c88b79172babacdc786619dd65184656e752dce1be0",
-     "size": 29360371
-    }
-   ],
-   "min_engine": "0.23.2",
-   "notes": "Qosha asks first, or refuses, when a program would send or change things in Google or Slack, or make payments. Delete cards name files in more cases.",
-   "rings": [
-    "test-pc",
-    "renato"
-   ],
-   "version": "1.20.67.70"
-  },
-  {
    "created": "2026-12-11T00:00:42+00:00",
    "files": [
     {
@@ -157,7 +156,7 @@
   }
  ],
  "schema": 1,
- "updated": "2026-12-29T16:22:01+00:00",
+ "updated": "2026-12-29T23:56:03+00:00",
  "upgrade": {
   "upgrade-qosha.ps1": {
    "path": "upgrade/upgrade-qosha.ps1",
